@@ -18,18 +18,21 @@ public class Postagem {
     @OneToMany(mappedBy = "postagem",cascade = CascadeType.ALL)
     private List<Curtida> curtidas = new ArrayList<>();
 
+    @OneToMany(mappedBy = "postagem",cascade = CascadeType.ALL)
+    private List<Comentario> comentarios = new ArrayList<>();
+
     @ManyToOne()
         @JoinColumn(name = "autor")
     @JsonIgnore()
     private Usuario autor;
 
 
-    public Integer getId() {
+    public Integer getPostagemId() {
         return PostagemId;
     }
 
-    public void setId(Integer id) {
-        this.PostagemId = id;
+    public void setPostagemId(Integer postagemId) {
+        PostagemId = postagemId;
     }
 
     public String getContent() {
@@ -54,6 +57,14 @@ public class Postagem {
 
     public void setCurtidas(List<Curtida> curtidas) {
         this.curtidas = curtidas;
+    }
+
+    public List<Comentario> getComentarios() {
+        return comentarios;
+    }
+
+    public void setComentarios(List<Comentario> comentarios) {
+        this.comentarios = comentarios;
     }
 
     public Usuario getAutor() {
