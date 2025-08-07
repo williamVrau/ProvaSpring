@@ -1,8 +1,6 @@
 package com.example.Prova.Spring.DTO;
 
-import jakarta.persistence.criteria.CriteriaBuilder;
-
-public class PostagemRequestDTO {
+public class ComentarioRequestDTO {
     private Integer idUsuario;
     private Integer idPostagem;
     private String content;

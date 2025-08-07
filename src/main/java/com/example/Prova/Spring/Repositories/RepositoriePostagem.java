@@ -1,4 +1,7 @@
 package com.example.Prova.Spring.Repositories;
 
-public interface RepositoriePostagem {
+import com.example.Prova.Spring.Entities.Postagem;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface RepositoriePostagem extends JpaRepository<Postagem,Integer> {
 }

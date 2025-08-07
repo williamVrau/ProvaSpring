@@ -1,4 +1,7 @@
 package com.example.Prova.Spring.Repositories;
 
-public interface RepositorieUsuario {
+import com.example.Prova.Spring.Entities.Usuario;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface RepositorieUsuario extends JpaRepository<Usuario,Integer> {
 }
